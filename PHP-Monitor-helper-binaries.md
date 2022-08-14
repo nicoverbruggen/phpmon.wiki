@@ -10,6 +10,12 @@ sudo chown "$(whoami)" /usr/local/bin
 
 If you do not want to make this folder writable for security reasons, you may also add the following folder to your `PATH` (only on PHP Monitor 5.5 and newer): `~/.config/phpmon/bin`.
 
+It is usually sufficient to add the following line to your `.zshrc` file if you want to add PHP Monitor's binaries to your `PATH`:
+
+```sh
+export PATH=$HOME/bin:~/.config/phpmon/bin:$PATH
+```
+
 ## How to use the helper files
 
 Here's how you can use these helpers. First, I recommend you check which version is globally linked:
