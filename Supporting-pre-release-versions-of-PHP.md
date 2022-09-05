@@ -46,7 +46,9 @@ Then, start up PHP Monitor again. It should now list the pre-release version of 
 
 ### Nico's Recommendation
 
-I recommend switching globally to PHP 8.2. Try it out in the command line, and then go back to PHP 8.1 as the global version. You can use site isolation to test PHP 8.2 with specific sites. 
+I recommend switching globally to PHP 8.2 to test if it works correctly, and *switching back to the stable version afterward*. 
+
+You can use site isolation to test PHP 8.2 with specific sites. 
 
 The helper `. pm82` should also work correctly, if you want to invoke PHP 8.2 on the command line, while remaining on PHP 8.1 globally.
 
