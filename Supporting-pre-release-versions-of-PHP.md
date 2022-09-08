@@ -24,9 +24,11 @@ brew install php@8.2
 
 The version of Valet you have installed may not support PHP 8.2.
 
+You need at least Laravel Valet **v3.1.11** which supports the pre-release version of PHP 8.2.
+
 <details>
 <summary>
-Learn more about Valet compatibility here.
+If you are on an older version (like Valet 2.x) read here for a workaround:
 </summary>
 
 Depending on which version of Valet you have installed, [you may need to tweak a source file](https://github.com/laravel/valet/blob/master/cli/Valet/Brew.php#L10) in your local Valet installation (in `~/.composer/vendor/laravel/valet/cli/Valet/Brew.php`). 
