@@ -22,6 +22,13 @@ brew install php@8.2
 
 ### Tweaking Valet
 
+The version of Valet you have installed may not support PHP 8.2.
+
+<details>
+<summary>
+Learn more about Valet compatibility here.
+</summary>
+
 Depending on which version of Valet you have installed, [you may need to tweak a source file](https://github.com/laravel/valet/blob/master/cli/Valet/Brew.php#L10) in your local Valet installation (in `~/.composer/vendor/laravel/valet/cli/Valet/Brew.php`). 
 
 If `php@8.2` is not listed in the array, add it:
@@ -34,7 +41,12 @@ const SUPPORTED_PHP_VERSIONS = [
         'php@8.0',
 ```
 
-After this, you should close PHP Monitor and run:
+Continue with the guide like before.
+</details>
+
+### Finalizing
+
+After installing the new PHP version and ensuring Valet is compatible with this version, you should close PHP Monitor and run:
 
 ```
 valet install
