@@ -4,7 +4,7 @@ First, you'll want to make sure that the pre-release version of PHP is actually 
 
 You can check the [source file](https://github.com/nicoverbruggen/phpmon/blob/main/phpmon/Common/Core/Constants.swift#L51) and see what pre-release version is supported. 
 
-At the time of writing, **PHP 8.3** is the pre-release version that is scheduled for release in 2023, and it is **supported by PHP Monitor**.
+At the time of writing, **PHP 8.5** is the pre-release version that is scheduled for release in 2025, and it is **supported by PHP Monitor**.
 
 ### Installing PHP pre-release
 
@@ -14,24 +14,25 @@ You'll want to ensure you have the correct tap installed (it should have been in
 brew tap shivammathur/php
 ```
 
-Then, you'll want to install e.g. PHP 8.3:
+Then, you'll want to install e.g. PHP 8.5:
 
 ```
-brew install php@8.3
+brew install php@8.5
 ```
 
 ### Tweaking Valet
 
-The version of Valet you have installed may not support PHP 8.3.
+The version of Valet you have installed may not support PHP 8.5.
 
 Depending on which version of Valet you have installed, [you may need to tweak a source file](https://github.com/laravel/valet/blob/master/cli/Valet/Brew.php#L10) in your local Valet installation (in `~/.composer/vendor/laravel/valet/cli/Valet/Brew.php`). 
 
-If `php@8.2` is not listed in the array, add it:
+If `php@8.5` is not listed in the array, add it:
 
 ```
 const SUPPORTED_PHP_VERSIONS = [
         'php',
-+       'php@8.3',
++       'php@8.4',
+        'php@8.3',
         'php@8.2',
         'php@8.1',
         'php@8.0',
@@ -53,15 +54,15 @@ Then, start up PHP Monitor again. It should now list the pre-release version of 
 
 ### Nico's Recommendation
 
-I recommend switching globally to PHP 8.3 to test if it works correctly, and *switching back to the stable version afterward*. 
+I recommend switching globally to PHP 8.5 to test if it works correctly, and *switching back to the stable version afterward*. 
 
-You can use site isolation to test PHP 8.3 with specific sites. 
+You can use site isolation to test PHP 8.5 with specific sites. 
 
-The helper `. pm83` should also work correctly, if you want to invoke PHP 8.3 on the command line, while remaining on PHP 8.2 globally.
+The helper `. pm85` should also work correctly, if you want to invoke PHP 8.5 on the command line, while remaining on PHP 8.4 globally.
 
 ```
-$ . pm83
-PHP Monitor has enabled this terminal to use PHP 8.3.
+$ . pm85
+PHP Monitor has enabled this terminal to use PHP 8.5.
 $ php -v
-PHP 8.3.0-dev (cli) (built: Sep  5 2022 00:36:41) (NTS)
+PHP 8.5.0-dev (cli) (built: Nov  X 20XX 00:XX:XX) (NTS)
 ```
