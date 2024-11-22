@@ -44,7 +44,7 @@ Both of these need to be updated for the environment to work correctly. The Home
 To do this manually, run:
 
 ```
-brew 
+brew tap shivammathur/php
 ```
 
 ### Upgrading Valet
