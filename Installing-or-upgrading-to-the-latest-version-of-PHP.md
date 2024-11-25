@@ -13,6 +13,8 @@ If you choose to upgrade, this will happen:
 
 This makes the upgrade process seamless for most users, without the usual disturbance of running `brew upgrade` and the `php` formula suddenly being a different PHP version!
 
+**If you do not want to retain the upgraded PHP version, you are free to remove it after using _Upgrade All_.**
+
 ## Why is a PHP version marked as unavailable?
 
 It may be possible that for a short duration (usually over the span of a few days prior to or after a major PHP update) a particular formula is unavailable due to it being migrated away/aliased.
