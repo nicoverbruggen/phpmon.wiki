@@ -4,7 +4,7 @@ First, you'll want to make sure that the pre-release version of PHP is actually 
 
 You can check the [source file](https://github.com/nicoverbruggen/phpmon/blob/main/phpmon/Common/Core/Constants.swift#L51) and see what pre-release version is supported. 
 
-At the time of writing, **PHP 8.5** is the pre-release version that is scheduled for release in 2025, and it is **supported by PHP Monitor 7.1**.
+At the time of writing, **PHP 8.5** is the pre-release version that is scheduled for release in 2025, and it is **supported by PHP Monitor 7.1 and newer**.
 
 ### Installing PHP pre-release
 
