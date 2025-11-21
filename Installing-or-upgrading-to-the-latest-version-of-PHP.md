@@ -17,6 +17,11 @@ This makes the upgrade process seamless for most users, without the usual distur
 
 ## Why is a PHP version marked as unavailable?
 
+There are two potential causes:
+
+- The new version is not available due to a migration (e.g. you will see PHP 8.4 listed as having an update to PHP 8.5, for example)
+- You do not have the `shivammathur/php` tap installed.
+
 It may be possible that for a short duration (usually over the span of a few days prior to or after a major PHP update) a particular formula is unavailable due to it being migrated away/aliased.
 
 You can try running:
@@ -25,7 +30,7 @@ You can try running:
 brew tap shivammathur/php
 ```
 
-and restart PHP Monitor. It may just take a few days.
+and restart PHP Monitor. This usually happens in the 48 hours after a new PHP version release due to how Homebrew works.
 
 
 ## How it works
