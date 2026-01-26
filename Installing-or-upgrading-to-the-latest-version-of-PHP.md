@@ -2,7 +2,7 @@
 
 ## What happens when I upgrade PHP to the latest version?
 
-PHP Monitor may be telling you that **PHP 8.3** will be upgraded to **PHP 8.4**, when you press _Upgrade All_. This is because the underlying formula for `php` has changed.
+PHP Monitor may be telling you that **PHP 8.4** will be upgraded to **PHP 8.5**, when you press _Upgrade All_. This is because the underlying formula for `php` has changed.
 
 If you choose to upgrade via PHP Monitor, this will happen:
 
